@@ -1,0 +1,2 @@
+Click: click_002.wav by Kenney (CC0), from https://github.com/Calinou/kenney-interface-sounds at 4596a49.
+Navigation: original synthesized wind swoosh, shaped from band-limited noise.
